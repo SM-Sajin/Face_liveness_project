@@ -1,0 +1,893 @@
+presentation_id,dataset,role,official_split,subject_id,mask_id,label,attack_type,path,file_prefix,n_frames
+casia_0000,casia,main,train,casia_train_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s1v1f,200
+casia_0001,casia,main,train,casia_train_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s1v2f,132
+casia_0002,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v3f,328
+casia_0003,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v4f,200
+casia_0004,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v5f,209
+casia_0005,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v6f,199
+casia_0006,casia,main,train,casia_train_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v7f,266
+casia_0007,casia,main,train,casia_train_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1v8f,202
+casia_0008,casia,main,train,casia_train_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1vHR_1f,286
+casia_0009,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1vHR_2f,247
+casia_0010,casia,main,train,casia_train_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1vHR_3f,80
+casia_0011,casia,main,train,casia_train_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s1vHR_4f,263
+casia_0012,casia,main,train,casia_train_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s2v1f,145
+casia_0013,casia,main,train,casia_train_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s2v2f,133
+casia_0014,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v3f,146
+casia_0015,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v4f,197
+casia_0016,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v5f,196
+casia_0017,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v6f,199
+casia_0018,casia,main,train,casia_train_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v7f,217
+casia_0019,casia,main,train,casia_train_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2v8f,200
+casia_0020,casia,main,train,casia_train_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2vHR_1f,351
+casia_0021,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2vHR_2f,221
+casia_0022,casia,main,train,casia_train_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2vHR_3f,130
+casia_0023,casia,main,train,casia_train_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s2vHR_4f,336
+casia_0024,casia,main,train,casia_train_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s3v1f,167
+casia_0025,casia,main,train,casia_train_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s3v2f,198
+casia_0026,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v3f,151
+casia_0027,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v4f,198
+casia_0028,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v5f,166
+casia_0029,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v6f,198
+casia_0030,casia,main,train,casia_train_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v7f,191
+casia_0031,casia,main,train,casia_train_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3v8f,158
+casia_0032,casia,main,train,casia_train_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3vHR_1f,195
+casia_0033,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3vHR_2f,234
+casia_0034,casia,main,train,casia_train_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3vHR_3f,143
+casia_0035,casia,main,train,casia_train_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s3vHR_4f,194
+casia_0036,casia,main,train,casia_train_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s4v1f,237
+casia_0037,casia,main,train,casia_train_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s4v2f,200
+casia_0038,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v3f,192
+casia_0039,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v4f,199
+casia_0040,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v5f,142
+casia_0041,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v6f,198
+casia_0042,casia,main,train,casia_train_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v7f,244
+casia_0043,casia,main,train,casia_train_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4v8f,199
+casia_0044,casia,main,train,casia_train_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4vHR_1f,299
+casia_0045,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4vHR_2f,234
+casia_0046,casia,main,train,casia_train_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4vHR_3f,130
+casia_0047,casia,main,train,casia_train_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s4vHR_4f,297
+casia_0048,casia,main,train,casia_train_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s5v1f,146
+casia_0049,casia,main,train,casia_train_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s5v2f,133
+casia_0050,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v3f,180
+casia_0051,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v4f,198
+casia_0052,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v5f,135
+casia_0053,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v6f,198
+casia_0054,casia,main,train,casia_train_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v7f,165
+casia_0055,casia,main,train,casia_train_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5v8f,139
+casia_0056,casia,main,train,casia_train_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5vHR_1f,169
+casia_0057,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5vHR_2f,247
+casia_0058,casia,main,train,casia_train_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5vHR_3f,117
+casia_0059,casia,main,train,casia_train_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s5vHR_4f,169
+casia_0060,casia,main,train,casia_train_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s6v1f,147
+casia_0061,casia,main,train,casia_train_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s6v2f,204
+casia_0062,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v3f,169
+casia_0063,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v4f,197
+casia_0064,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v5f,121
+casia_0065,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v6f,197
+casia_0066,casia,main,train,casia_train_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v7f,361
+casia_0067,casia,main,train,casia_train_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6v8f,199
+casia_0068,casia,main,train,casia_train_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6vHR_1f,377
+casia_0069,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6vHR_2f,260
+casia_0070,casia,main,train,casia_train_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6vHR_3f,104
+casia_0071,casia,main,train,casia_train_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s6vHR_4f,365
+casia_0072,casia,main,train,casia_train_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s7v1f,145
+casia_0073,casia,main,train,casia_train_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s7v2f,133
+casia_0074,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v3f,272
+casia_0075,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v4f,203
+casia_0076,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v5f,151
+casia_0077,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v6f,200
+casia_0078,casia,main,train,casia_train_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v7f,125
+casia_0079,casia,main,train,casia_train_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7v8f,117
+casia_0080,casia,main,train,casia_train_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7vHR_1f,156
+casia_0081,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7vHR_2f,247
+casia_0082,casia,main,train,casia_train_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7vHR_3f,104
+casia_0083,casia,main,train,casia_train_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s7vHR_4f,155
+casia_0084,casia,main,train,casia_train_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s8v1f,211
+casia_0085,casia,main,train,casia_train_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s8v2f,133
+casia_0086,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v3f,171
+casia_0087,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v4f,198
+casia_0088,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v5f,144
+casia_0089,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v6f,198
+casia_0090,casia,main,train,casia_train_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v7f,178
+casia_0091,casia,main,train,casia_train_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8v8f,126
+casia_0092,casia,main,train,casia_train_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8vHR_1f,198
+casia_0093,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8vHR_2f,234
+casia_0094,casia,main,train,casia_train_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8vHR_3f,130
+casia_0095,casia,main,train,casia_train_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s8vHR_4f,178
+casia_0096,casia,main,train,casia_train_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s9v1f,185
+casia_0097,casia,main,train,casia_train_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s9v2f,202
+casia_0098,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v3f,204
+casia_0099,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v4f,199
+casia_0100,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v5f,179
+casia_0101,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v6f,198
+casia_0102,casia,main,train,casia_train_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v7f,148
+casia_0103,casia,main,train,casia_train_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9v8f,145
+casia_0104,casia,main,train,casia_train_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9vHR_1f,156
+casia_0105,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9vHR_2f,221
+casia_0106,casia,main,train,casia_train_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9vHR_3f,104
+casia_0107,casia,main,train,casia_train_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s9vHR_4f,151
+casia_0108,casia,main,train,casia_train_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s10v1f,102
+casia_0109,casia,main,train,casia_train_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s10v2f,143
+casia_0110,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v3f,96
+casia_0111,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v4f,197
+casia_0112,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v5f,176
+casia_0113,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v6f,197
+casia_0114,casia,main,train,casia_train_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v7f,177
+casia_0115,casia,main,train,casia_train_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10v8f,157
+casia_0116,casia,main,train,casia_train_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10vHR_1f,182
+casia_0117,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10vHR_2f,247
+casia_0118,casia,main,train,casia_train_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10vHR_3f,130
+casia_0119,casia,main,train,casia_train_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s10vHR_4f,176
+casia_0120,casia,main,train,casia_train_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s11v1f,174
+casia_0121,casia,main,train,casia_train_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s11v2f,201
+casia_0122,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v3f,221
+casia_0123,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v4f,195
+casia_0124,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v5f,164
+casia_0125,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v6f,195
+casia_0126,casia,main,train,casia_train_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v7f,322
+casia_0127,casia,main,train,casia_train_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11v8f,150
+casia_0128,casia,main,train,casia_train_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11vHR_1f,336
+casia_0129,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11vHR_2f,215
+casia_0130,casia,main,train,casia_train_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11vHR_3f,156
+casia_0131,casia,main,train,casia_train_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s11vHR_4f,322
+casia_0132,casia,main,train,casia_train_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s12v1f,212
+casia_0133,casia,main,train,casia_train_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s12v2f,200
+casia_0134,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v3f,223
+casia_0135,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v4f,195
+casia_0136,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v5f,179
+casia_0137,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v6f,196
+casia_0138,casia,main,train,casia_train_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v7f,380
+casia_0139,casia,main,train,casia_train_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12v8f,199
+casia_0140,casia,main,train,casia_train_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12vHR_1f,390
+casia_0141,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12vHR_2f,273
+casia_0142,casia,main,train,casia_train_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12vHR_3f,104
+casia_0143,casia,main,train,casia_train_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s12vHR_4f,360
+casia_0144,casia,main,train,casia_train_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s13v1f,176
+casia_0145,casia,main,train,casia_train_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s13v2f,132
+casia_0146,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v3f,214
+casia_0147,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v4f,212
+casia_0148,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v5f,133
+casia_0149,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v6f,198
+casia_0150,casia,main,train,casia_train_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v7f,169
+casia_0151,casia,main,train,casia_train_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13v8f,132
+casia_0152,casia,main,train,casia_train_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13vHR_1f,169
+casia_0153,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13vHR_2f,338
+casia_0154,casia,main,train,casia_train_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13vHR_3f,130
+casia_0155,casia,main,train,casia_train_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s13vHR_4f,165
+casia_0156,casia,main,train,casia_train_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s14v1f,177
+casia_0157,casia,main,train,casia_train_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s14v2f,132
+casia_0158,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v3f,246
+casia_0159,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v4f,197
+casia_0160,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v5f,175
+casia_0161,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v6f,199
+casia_0162,casia,main,train,casia_train_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v7f,162
+casia_0163,casia,main,train,casia_train_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14v8f,133
+casia_0164,casia,main,train,casia_train_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14vHR_1f,169
+casia_0165,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14vHR_2f,273
+casia_0166,casia,main,train,casia_train_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14vHR_3f,117
+casia_0167,casia,main,train,casia_train_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s14vHR_4f,162
+casia_0168,casia,main,train,casia_train_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s15v1f,133
+casia_0169,casia,main,train,casia_train_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s15v2f,195
+casia_0170,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v3f,171
+casia_0171,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v4f,198
+casia_0172,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v5f,134
+casia_0173,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v6f,196
+casia_0174,casia,main,train,casia_train_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v7f,141
+casia_0175,casia,main,train,casia_train_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15v8f,109
+casia_0176,casia,main,train,casia_train_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15vHR_1f,143
+casia_0177,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15vHR_2f,234
+casia_0178,casia,main,train,casia_train_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15vHR_3f,104
+casia_0179,casia,main,train,casia_train_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s15vHR_4f,140
+casia_0180,casia,main,train,casia_train_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s16v1f,161
+casia_0181,casia,main,train,casia_train_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s16v2f,136
+casia_0182,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v3f,197
+casia_0183,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v4f,197
+casia_0184,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v5f,174
+casia_0185,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v6f,195
+casia_0186,casia,main,train,casia_train_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v7f,167
+casia_0187,casia,main,train,casia_train_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16v8f,133
+casia_0188,casia,main,train,casia_train_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16vHR_1f,169
+casia_0189,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16vHR_2f,247
+casia_0190,casia,main,train,casia_train_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16vHR_3f,117
+casia_0191,casia,main,train,casia_train_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s16vHR_4f,166
+casia_0192,casia,main,train,casia_train_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s17v1f,98
+casia_0193,casia,main,train,casia_train_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s17v2f,133
+casia_0194,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v3f,199
+casia_0195,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v4f,196
+casia_0196,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v5f,161
+casia_0197,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v6f,196
+casia_0198,casia,main,train,casia_train_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v7f,190
+casia_0199,casia,main,train,casia_train_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17v8f,154
+casia_0200,casia,main,train,casia_train_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17vHR_1f,195
+casia_0201,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17vHR_2f,247
+casia_0202,casia,main,train,casia_train_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17vHR_3f,117
+casia_0203,casia,main,train,casia_train_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s17vHR_4f,190
+casia_0204,casia,main,train,casia_train_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s18v1f,159
+casia_0205,casia,main,train,casia_train_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s18v2f,133
+casia_0206,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v3f,135
+casia_0207,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v4f,197
+casia_0208,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v5f,144
+casia_0209,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v6f,195
+casia_0210,casia,main,train,casia_train_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v7f,175
+casia_0211,casia,main,train,casia_train_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18v8f,146
+casia_0212,casia,main,train,casia_train_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18vHR_1f,182
+casia_0213,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18vHR_2f,286
+casia_0214,casia,main,train,casia_train_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18vHR_3f,130
+casia_0215,casia,main,train,casia_train_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s18vHR_4f,188
+casia_0216,casia,main,train,casia_train_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s19v1f,106
+casia_0217,casia,main,train,casia_train_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s19v2f,133
+casia_0218,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v3f,201
+casia_0219,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v4f,196
+casia_0220,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v5f,156
+casia_0221,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v6f,195
+casia_0222,casia,main,train,casia_train_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v7f,180
+casia_0223,casia,main,train,casia_train_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19v8f,141
+casia_0224,casia,main,train,casia_train_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19vHR_1f,182
+casia_0225,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19vHR_2f,234
+casia_0226,casia,main,train,casia_train_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19vHR_3f,104
+casia_0227,casia,main,train,casia_train_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s19vHR_4f,182
+casia_0228,casia,main,train,casia_train_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s20v1f,116
+casia_0229,casia,main,train,casia_train_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/live,s20v2f,134
+casia_0230,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v3f,156
+casia_0231,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v4f,196
+casia_0232,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v5f,151
+casia_0233,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v6f,194
+casia_0234,casia,main,train,casia_train_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v7f,259
+casia_0235,casia,main,train,casia_train_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20v8f,199
+casia_0236,casia,main,train,casia_train_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20vHR_1f,273
+casia_0237,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20vHR_2f,312
+casia_0238,casia,main,train,casia_train_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20vHR_3f,117
+casia_0239,casia,main,train,casia_train_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/train/spoof,s20vHR_4f,258
+casia_0240,casia,main,test,casia_test_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s1v1f,161
+casia_0241,casia,main,test,casia_test_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s1v2f,133
+casia_0242,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v3f,213
+casia_0243,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v4f,198
+casia_0244,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v5f,150
+casia_0245,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v6f,195
+casia_0246,casia,main,test,casia_test_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v7f,115
+casia_0247,casia,main,test,casia_test_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1v8f,89
+casia_0248,casia,main,test,casia_test_01,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1vHR_1f,130
+casia_0249,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1vHR_2f,247
+casia_0250,casia,main,test,casia_test_01,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1vHR_3f,91
+casia_0251,casia,main,test,casia_test_01,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s1vHR_4f,115
+casia_0252,casia,main,test,casia_test_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s2v1f,178
+casia_0253,casia,main,test,casia_test_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s2v2f,136
+casia_0254,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v3f,217
+casia_0255,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v4f,195
+casia_0256,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v5f,142
+casia_0257,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v6f,196
+casia_0258,casia,main,test,casia_test_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v7f,154
+casia_0259,casia,main,test,casia_test_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2v8f,121
+casia_0260,casia,main,test,casia_test_02,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2vHR_1f,156
+casia_0261,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2vHR_2f,273
+casia_0262,casia,main,test,casia_test_02,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2vHR_3f,143
+casia_0263,casia,main,test,casia_test_02,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s2vHR_4f,143
+casia_0264,casia,main,test,casia_test_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s3v1f,198
+casia_0265,casia,main,test,casia_test_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s3v2f,133
+casia_0266,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v3f,200
+casia_0267,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v4f,195
+casia_0268,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v5f,174
+casia_0269,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v6f,195
+casia_0270,casia,main,test,casia_test_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v7f,246
+casia_0271,casia,main,test,casia_test_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3v8f,199
+casia_0272,casia,main,test,casia_test_03,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3vHR_1f,260
+casia_0273,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3vHR_2f,234
+casia_0274,casia,main,test,casia_test_03,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3vHR_3f,117
+casia_0275,casia,main,test,casia_test_03,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s3vHR_4f,252
+casia_0276,casia,main,test,casia_test_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s4v1f,190
+casia_0277,casia,main,test,casia_test_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s4v2f,197
+casia_0278,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v3f,225
+casia_0279,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v4f,195
+casia_0280,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v5f,139
+casia_0281,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v6f,195
+casia_0282,casia,main,test,casia_test_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v7f,167
+casia_0283,casia,main,test,casia_test_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4v8f,170
+casia_0284,casia,main,test,casia_test_04,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4vHR_1f,169
+casia_0285,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4vHR_2f,259
+casia_0286,casia,main,test,casia_test_04,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4vHR_3f,169
+casia_0287,casia,main,test,casia_test_04,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s4vHR_4f,161
+casia_0288,casia,main,test,casia_test_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s5v1f,158
+casia_0289,casia,main,test,casia_test_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s5v2f,132
+casia_0290,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v3f,161
+casia_0291,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v4f,196
+casia_0292,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v5f,111
+casia_0293,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v6f,196
+casia_0294,casia,main,test,casia_test_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v7f,162
+casia_0295,casia,main,test,casia_test_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5v8f,125
+casia_0296,casia,main,test,casia_test_05,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5vHR_1f,158
+casia_0297,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5vHR_2f,229
+casia_0298,casia,main,test,casia_test_05,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5vHR_3f,104
+casia_0299,casia,main,test,casia_test_05,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s5vHR_4f,172
+casia_0300,casia,main,test,casia_test_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s6v1f,127
+casia_0301,casia,main,test,casia_test_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s6v2f,134
+casia_0302,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v3f,201
+casia_0303,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v4f,195
+casia_0304,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v5f,166
+casia_0305,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v6f,195
+casia_0306,casia,main,test,casia_test_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v7f,158
+casia_0307,casia,main,test,casia_test_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6v8f,138
+casia_0308,casia,main,test,casia_test_06,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6vHR_1f,169
+casia_0309,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6vHR_2f,234
+casia_0310,casia,main,test,casia_test_06,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6vHR_3f,156
+casia_0311,casia,main,test,casia_test_06,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s6vHR_4f,160
+casia_0312,casia,main,test,casia_test_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s7v1f,142
+casia_0313,casia,main,test,casia_test_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s7v2f,133
+casia_0314,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v3f,185
+casia_0315,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v4f,195
+casia_0316,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v5f,189
+casia_0317,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v6f,195
+casia_0318,casia,main,test,casia_test_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v7f,162
+casia_0319,casia,main,test,casia_test_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7v8f,130
+casia_0320,casia,main,test,casia_test_07,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7vHR_1f,169
+casia_0321,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7vHR_2f,234
+casia_0322,casia,main,test,casia_test_07,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7vHR_3f,186
+casia_0323,casia,main,test,casia_test_07,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s7vHR_4f,165
+casia_0324,casia,main,test,casia_test_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s8v1f,141
+casia_0325,casia,main,test,casia_test_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s8v2f,205
+casia_0326,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v3f,195
+casia_0327,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v4f,196
+casia_0328,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v5f,146
+casia_0329,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v6f,195
+casia_0330,casia,main,test,casia_test_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v7f,202
+casia_0331,casia,main,test,casia_test_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8v8f,165
+casia_0332,casia,main,test,casia_test_08,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8vHR_1f,208
+casia_0333,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8vHR_2f,273
+casia_0334,casia,main,test,casia_test_08,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8vHR_3f,117
+casia_0335,casia,main,test,casia_test_08,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s8vHR_4f,222
+casia_0336,casia,main,test,casia_test_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s9v1f,131
+casia_0337,casia,main,test,casia_test_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s9v2f,211
+casia_0338,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v3f,200
+casia_0339,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v4f,195
+casia_0340,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v5f,168
+casia_0341,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v6f,196
+casia_0342,casia,main,test,casia_test_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v7f,300
+casia_0343,casia,main,test,casia_test_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9v8f,200
+casia_0344,casia,main,test,casia_test_09,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9vHR_1f,312
+casia_0345,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9vHR_2f,221
+casia_0346,casia,main,test,casia_test_09,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9vHR_3f,117
+casia_0347,casia,main,test,casia_test_09,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s9vHR_4f,300
+casia_0348,casia,main,test,casia_test_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s10v1f,145
+casia_0349,casia,main,test,casia_test_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s10v2f,199
+casia_0350,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v3f,176
+casia_0351,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v4f,195
+casia_0352,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v5f,159
+casia_0353,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v6f,195
+casia_0354,casia,main,test,casia_test_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v7f,143
+casia_0355,casia,main,test,casia_test_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10v8f,131
+casia_0356,casia,main,test,casia_test_10,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10vHR_1f,156
+casia_0357,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10vHR_2f,273
+casia_0358,casia,main,test,casia_test_10,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10vHR_3f,104
+casia_0359,casia,main,test,casia_test_10,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s10vHR_4f,151
+casia_0360,casia,main,test,casia_test_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s11v1f,107
+casia_0361,casia,main,test,casia_test_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s11v2f,134
+casia_0362,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v3f,211
+casia_0363,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v4f,198
+casia_0364,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v5f,201
+casia_0365,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v6f,197
+casia_0366,casia,main,test,casia_test_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v7f,142
+casia_0367,casia,main,test,casia_test_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11v8f,99
+casia_0368,casia,main,test,casia_test_11,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11vHR_1f,143
+casia_0369,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11vHR_2f,247
+casia_0370,casia,main,test,casia_test_11,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11vHR_3f,143
+casia_0371,casia,main,test,casia_test_11,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s11vHR_4f,132
+casia_0372,casia,main,test,casia_test_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s12v1f,145
+casia_0373,casia,main,test,casia_test_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s12v2f,133
+casia_0374,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v3f,146
+casia_0375,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v4f,197
+casia_0376,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v5f,143
+casia_0377,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v6f,197
+casia_0378,casia,main,test,casia_test_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v7f,228
+casia_0379,casia,main,test,casia_test_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12v8f,198
+casia_0380,casia,main,test,casia_test_12,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12vHR_1f,234
+casia_0381,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12vHR_2f,299
+casia_0382,casia,main,test,casia_test_12,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12vHR_3f,117
+casia_0383,casia,main,test,casia_test_12,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s12vHR_4f,229
+casia_0384,casia,main,test,casia_test_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s13v1f,225
+casia_0385,casia,main,test,casia_test_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s13v2f,203
+casia_0386,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v3f,142
+casia_0387,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v4f,199
+casia_0388,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v5f,164
+casia_0389,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v6f,197
+casia_0390,casia,main,test,casia_test_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v7f,153
+casia_0391,casia,main,test,casia_test_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13v8f,131
+casia_0392,casia,main,test,casia_test_13,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13vHR_1f,169
+casia_0393,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13vHR_2f,260
+casia_0394,casia,main,test,casia_test_13,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13vHR_3f,104
+casia_0395,casia,main,test,casia_test_13,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s13vHR_4f,175
+casia_0396,casia,main,test,casia_test_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s14v1f,488
+casia_0397,casia,main,test,casia_test_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s14v2f,199
+casia_0398,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v3f,129
+casia_0399,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v4f,198
+casia_0400,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v5f,191
+casia_0401,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v6f,197
+casia_0402,casia,main,test,casia_test_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v7f,226
+casia_0403,casia,main,test,casia_test_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14v8f,199
+casia_0404,casia,main,test,casia_test_14,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14vHR_1f,234
+casia_0405,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14vHR_2f,247
+casia_0406,casia,main,test,casia_test_14,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14vHR_3f,130
+casia_0407,casia,main,test,casia_test_14,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s14vHR_4f,219
+casia_0408,casia,main,test,casia_test_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s15v1f,244
+casia_0409,casia,main,test,casia_test_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s15v2f,136
+casia_0410,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v3f,157
+casia_0411,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v4f,197
+casia_0412,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v5f,162
+casia_0413,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v6f,197
+casia_0414,casia,main,test,casia_test_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v7f,123
+casia_0415,casia,main,test,casia_test_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15v8f,103
+casia_0416,casia,main,test,casia_test_15,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15vHR_1f,143
+casia_0417,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15vHR_2f,236
+casia_0418,casia,main,test,casia_test_15,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15vHR_3f,117
+casia_0419,casia,main,test,casia_test_15,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s15vHR_4f,139
+casia_0420,casia,main,test,casia_test_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s16v1f,138
+casia_0421,casia,main,test,casia_test_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s16v2f,229
+casia_0422,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v3f,280
+casia_0423,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v4f,200
+casia_0424,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v5f,121
+casia_0425,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v6f,199
+casia_0426,casia,main,test,casia_test_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v7f,296
+casia_0427,casia,main,test,casia_test_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16v8f,199
+casia_0428,casia,main,test,casia_test_16,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16vHR_1f,312
+casia_0429,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16vHR_2f,234
+casia_0430,casia,main,test,casia_test_16,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16vHR_3f,104
+casia_0431,casia,main,test,casia_test_16,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s16vHR_4f,296
+casia_0432,casia,main,test,casia_test_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s17v1f,138
+casia_0433,casia,main,test,casia_test_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s17v2f,133
+casia_0434,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v3f,140
+casia_0435,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v4f,198
+casia_0436,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v5f,154
+casia_0437,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v6f,199
+casia_0438,casia,main,test,casia_test_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v7f,126
+casia_0439,casia,main,test,casia_test_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17v8f,97
+casia_0440,casia,main,test,casia_test_17,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17vHR_1f,104
+casia_0441,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17vHR_2f,233
+casia_0442,casia,main,test,casia_test_17,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17vHR_3f,84
+casia_0443,casia,main,test,casia_test_17,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s17vHR_4f,122
+casia_0444,casia,main,test,casia_test_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s18v1f,48
+casia_0445,casia,main,test,casia_test_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s18v2f,133
+casia_0446,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v3f,276
+casia_0447,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v4f,202
+casia_0448,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v5f,133
+casia_0449,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v6f,199
+casia_0450,casia,main,test,casia_test_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v7f,250
+casia_0451,casia,main,test,casia_test_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18v8f,200
+casia_0452,casia,main,test,casia_test_18,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18vHR_1f,260
+casia_0453,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18vHR_2f,247
+casia_0454,casia,main,test,casia_test_18,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18vHR_3f,234
+casia_0455,casia,main,test,casia_test_18,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s18vHR_4f,253
+casia_0456,casia,main,test,casia_test_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s19v1f,97
+casia_0457,casia,main,test,casia_test_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s19v2f,212
+casia_0458,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v3f,163
+casia_0459,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v4f,198
+casia_0460,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v5f,143
+casia_0461,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v6f,198
+casia_0462,casia,main,test,casia_test_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v7f,135
+casia_0463,casia,main,test,casia_test_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19v8f,114
+casia_0464,casia,main,test,casia_test_19,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19vHR_1f,143
+casia_0465,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19vHR_2f,234
+casia_0466,casia,main,test,casia_test_19,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19vHR_3f,110
+casia_0467,casia,main,test,casia_test_19,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s19vHR_4f,145
+casia_0468,casia,main,test,casia_test_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s20v1f,147
+casia_0469,casia,main,test,casia_test_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s20v2f,199
+casia_0470,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v3f,274
+casia_0471,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v4f,199
+casia_0472,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v5f,118
+casia_0473,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v6f,199
+casia_0474,casia,main,test,casia_test_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v7f,151
+casia_0475,casia,main,test,casia_test_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20v8f,110
+casia_0476,casia,main,test,casia_test_20,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20vHR_1f,156
+casia_0477,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20vHR_2f,298
+casia_0478,casia,main,test,casia_test_20,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20vHR_3f,117
+casia_0479,casia,main,test,casia_test_20,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s20vHR_4f,152
+casia_0480,casia,main,test,casia_test_21,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s21v1f,115
+casia_0481,casia,main,test,casia_test_21,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s21v2f,205
+casia_0482,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v3f,214
+casia_0483,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v4f,195
+casia_0484,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v5f,112
+casia_0485,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v6f,195
+casia_0486,casia,main,test,casia_test_21,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v7f,152
+casia_0487,casia,main,test,casia_test_21,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21v8f,151
+casia_0488,casia,main,test,casia_test_21,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21vHR_1f,156
+casia_0489,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21vHR_2f,234
+casia_0490,casia,main,test,casia_test_21,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21vHR_3f,351
+casia_0491,casia,main,test,casia_test_21,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s21vHR_4f,148
+casia_0492,casia,main,test,casia_test_22,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s22v1f,126
+casia_0493,casia,main,test,casia_test_22,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s22v2f,205
+casia_0494,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v3f,202
+casia_0495,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v4f,195
+casia_0496,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v5f,135
+casia_0497,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v6f,195
+casia_0498,casia,main,test,casia_test_22,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v7f,151
+casia_0499,casia,main,test,casia_test_22,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22v8f,116
+casia_0500,casia,main,test,casia_test_22,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22vHR_1f,156
+casia_0501,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22vHR_2f,312
+casia_0502,casia,main,test,casia_test_22,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22vHR_3f,117
+casia_0503,casia,main,test,casia_test_22,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s22vHR_4f,151
+casia_0504,casia,main,test,casia_test_23,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s23v1f,136
+casia_0505,casia,main,test,casia_test_23,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s23v2f,207
+casia_0506,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v3f,199
+casia_0507,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v4f,195
+casia_0508,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v5f,128
+casia_0509,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v6f,195
+casia_0510,casia,main,test,casia_test_23,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v7f,225
+casia_0511,casia,main,test,casia_test_23,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23v8f,186
+casia_0512,casia,main,test,casia_test_23,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23vHR_1f,234
+casia_0513,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23vHR_2f,259
+casia_0514,casia,main,test,casia_test_23,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23vHR_3f,182
+casia_0515,casia,main,test,casia_test_23,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s23vHR_4f,232
+casia_0516,casia,main,test,casia_test_24,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s24v1f,159
+casia_0517,casia,main,test,casia_test_24,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s24v2f,211
+casia_0518,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v3f,210
+casia_0519,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v4f,196
+casia_0520,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v5f,156
+casia_0521,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v6f,195
+casia_0522,casia,main,test,casia_test_24,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v7f,248
+casia_0523,casia,main,test,casia_test_24,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24v8f,199
+casia_0524,casia,main,test,casia_test_24,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24vHR_1f,260
+casia_0525,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24vHR_2f,248
+casia_0526,casia,main,test,casia_test_24,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24vHR_3f,142
+casia_0527,casia,main,test,casia_test_24,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s24vHR_4f,248
+casia_0528,casia,main,test,casia_test_25,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s25v1f,125
+casia_0529,casia,main,test,casia_test_25,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s25v2f,204
+casia_0530,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v3f,161
+casia_0531,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v4f,195
+casia_0532,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v5f,194
+casia_0533,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v6f,195
+casia_0534,casia,main,test,casia_test_25,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v7f,142
+casia_0535,casia,main,test,casia_test_25,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25v8f,105
+casia_0536,casia,main,test,casia_test_25,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25vHR_1f,138
+casia_0537,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25vHR_2f,218
+casia_0538,casia,main,test,casia_test_25,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25vHR_3f,130
+casia_0539,casia,main,test,casia_test_25,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s25vHR_4f,142
+casia_0540,casia,main,test,casia_test_26,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s26v1f,175
+casia_0541,casia,main,test,casia_test_26,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s26v2f,199
+casia_0542,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v3f,178
+casia_0543,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v4f,196
+casia_0544,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v5f,136
+casia_0545,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v6f,195
+casia_0546,casia,main,test,casia_test_26,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v7f,221
+casia_0547,casia,main,test,casia_test_26,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26v8f,189
+casia_0548,casia,main,test,casia_test_26,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26vHR_1f,234
+casia_0549,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26vHR_2f,246
+casia_0550,casia,main,test,casia_test_26,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26vHR_3f,117
+casia_0551,casia,main,test,casia_test_26,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s26vHR_4f,230
+casia_0552,casia,main,test,casia_test_27,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s27v1f,127
+casia_0553,casia,main,test,casia_test_27,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s27v2f,135
+casia_0554,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v3f,170
+casia_0555,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v4f,196
+casia_0556,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v5f,185
+casia_0557,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v6f,196
+casia_0558,casia,main,test,casia_test_27,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v7f,199
+casia_0559,casia,main,test,casia_test_27,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27v8f,163
+casia_0560,casia,main,test,casia_test_27,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27vHR_1f,208
+casia_0561,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27vHR_2f,273
+casia_0562,casia,main,test,casia_test_27,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27vHR_3f,130
+casia_0563,casia,main,test,casia_test_27,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s27vHR_4f,203
+casia_0564,casia,main,test,casia_test_28,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s28v1f,214
+casia_0565,casia,main,test,casia_test_28,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s28v2f,199
+casia_0566,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v3f,201
+casia_0567,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v4f,200
+casia_0568,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v5f,168
+casia_0569,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v6f,198
+casia_0570,casia,main,test,casia_test_28,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v7f,114
+casia_0571,casia,main,test,casia_test_28,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28v8f,89
+casia_0572,casia,main,test,casia_test_28,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28vHR_1f,130
+casia_0573,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28vHR_2f,241
+casia_0574,casia,main,test,casia_test_28,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28vHR_3f,221
+casia_0575,casia,main,test,casia_test_28,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s28vHR_4f,125
+casia_0576,casia,main,test,casia_test_29,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s29v1f,167
+casia_0577,casia,main,test,casia_test_29,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s29v2f,201
+casia_0578,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v3f,271
+casia_0579,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v4f,195
+casia_0580,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v5f,166
+casia_0581,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v6f,198
+casia_0582,casia,main,test,casia_test_29,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v7f,182
+casia_0583,casia,main,test,casia_test_29,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29v8f,149
+casia_0584,casia,main,test,casia_test_29,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29vHR_1f,195
+casia_0585,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29vHR_2f,182
+casia_0586,casia,main,test,casia_test_29,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29vHR_3f,195
+casia_0587,casia,main,test,casia_test_29,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s29vHR_4f,189
+casia_0588,casia,main,test,casia_test_30,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s30v1f,138
+casia_0589,casia,main,test,casia_test_30,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/live,s30v2f,208
+casia_0590,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v3f,270
+casia_0591,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v4f,195
+casia_0592,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v5f,184
+casia_0593,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v6f,195
+casia_0594,casia,main,test,casia_test_30,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v7f,278
+casia_0595,casia,main,test,casia_test_30,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30v8f,200
+casia_0596,casia,main,test,casia_test_30,,1,none,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30vHR_1f,286
+casia_0597,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30vHR_2f,273
+casia_0598,casia,main,test,casia_test_30,,0,print,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30vHR_3f,169
+casia_0599,casia,main,test,casia_test_30,,0,replay,425 dataset/casia-fasdzip/casia-fasd/test/spoof,s30vHR_4f,280
+silicone_0600,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Extra shooting angles/1. Back close.MOV,,340
+silicone_0601,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Extra shooting angles/2. Back far.MOV,,350
+silicone_0602,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Extra shooting angles/3. Left.MOV,,73
+silicone_0603,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Extra shooting angles/4. Right.MOV,,81
+silicone_0604,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Extra shooting angles/Core - selfie mode.MOV,,384
+silicone_0605,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/18.MOV,,607
+silicone_0606,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/2.mp4,,317
+silicone_0607,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/33.mp4,,250
+silicone_0608,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/35.MOV,,330
+silicone_0609,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/37.mp4,,375
+silicone_0610,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/52.MOV,,336
+silicone_0611,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Outside environment/Outside environment/65.mp4,,308
+silicone_0612,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 3/108.mp4,,819
+silicone_0613,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 3/134.mp4,,738
+silicone_0614,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 3/167.mp4,,722
+silicone_0615,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 3/22.mp4,,792
+silicone_0616,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 3/39.mp4,,909
+silicone_0617,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 6/VID_20240611_181615.mp4,,361
+silicone_0618,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 6/VID_20240611_185727.mp4,,424
+silicone_0619,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 6/VID_20240611_194103.mp4,,416
+silicone_0620,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 6/VID_20240612_105754.mp4,,414
+silicone_0621,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/android/Mask 6/VID_20240612_120157.mp4,,415
+silicone_0622,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 3/113.MOV,,378
+silicone_0623,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 3/138.MOV,,353
+silicone_0624,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 3/37.MOV,,397
+silicone_0625,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 3/49.MOV,,388
+silicone_0626,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 3/83.MOV,,421
+silicone_0627,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5046.MOV,,358
+silicone_0628,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5072.MOV,,398
+silicone_0629,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5132.MOV,,382
+silicone_0630,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5175.MOV,,361
+silicone_0631,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5194.MOV,,382
+silicone_0632,silicone,mask,,silicone_performer,silicone,0,mask3d,425 dataset/archive/Silicone Mask - 21 Public samples/iOs/Mask 6/IMG_5211.MOV,,350
+textile_0633,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5143.MOV,,278
+textile_0634,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5145.MOV,,277
+textile_0635,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5151.MOV,,274
+textile_0636,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5159.MOV,,295
+textile_0637,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5170.MOV,,296
+textile_0638,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5171.MOV,,260
+textile_0639,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/iPhone14Pro/IMG_5181.MOV,,264
+textile_0640,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_181931.mp4,,301
+textile_0641,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_182036.mp4,,260
+textile_0642,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_182148.mp4,,265
+textile_0643,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_182424.mp4,,280
+textile_0644,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_183829.mp4,,265
+textile_0645,textile,mask,,textile_wearer,textile_id1,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id1/Samsung_S23/20250528_184443.mp4,,288
+textile_0646,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/iPhone14Pro/IMG_5183.MOV,,272
+textile_0647,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/iPhone14Pro/IMG_5189.MOV,,263
+textile_0648,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/iPhone14Pro/IMG_5192.MOV,,281
+textile_0649,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/iPhone14Pro/IMG_5193.MOV,,257
+textile_0650,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/iPhone14Pro/IMG_5201.MOV,,266
+textile_0651,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/Samsung_S23/20250528_190425.mp4,,262
+textile_0652,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/Samsung_S23/20250528_190841.mp4,,263
+textile_0653,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/Samsung_S23/20250528_191234.mp4,,262
+textile_0654,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/Samsung_S23/20250528_191333.mp4,,266
+textile_0655,textile,mask,,textile_wearer,textile_id2,0,mask3d,425 dataset/cloth_mask/Textile 3D Face Mask Attack Sample/id2/Samsung_S23/20250528_191602.mp4,,261
+paper_0656,paper,mask,,,paper_01,0,paper_mask,425 dataset/mask_attack/files/1.mp4,,18
+paper_0657,paper,mask,,,paper_10,0,paper_mask,425 dataset/mask_attack/files/10.mp4,,27
+paper_0658,paper,mask,,,paper_02,0,paper_mask,425 dataset/mask_attack/files/2.mp4,,19
+paper_0659,paper,mask,,,paper_03,0,paper_mask,425 dataset/mask_attack/files/3.mp4,,18
+paper_0660,paper,mask,,,paper_04,0,paper_mask,425 dataset/mask_attack/files/4.mp4,,30
+paper_0661,paper,mask,,,paper_05,0,paper_mask,425 dataset/mask_attack/files/5.mp4,,30
+paper_0662,paper,mask,,,paper_06,0,paper_mask,425 dataset/mask_attack/files/6.mp4,,30
+paper_0663,paper,mask,,,paper_07,0,paper_mask,425 dataset/mask_attack/files/7.mp4,,18
+paper_0664,paper,mask,,,paper_08,0,paper_mask,425 dataset/mask_attack/files/8.mp4,,25
+paper_0665,paper,mask,,,paper_09,0,paper_mask,425 dataset/mask_attack/files/9.mp4,,22
+kaggle_replay_0666,kaggle_replay,optional,train,kaggle_00,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/0,,35
+kaggle_replay_0667,kaggle_replay,optional,train,kaggle_00,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/0,,34
+kaggle_replay_0668,kaggle_replay,optional,train,kaggle_01,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/1,,21
+kaggle_replay_0669,kaggle_replay,optional,train,kaggle_01,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/1,,19
+kaggle_replay_0670,kaggle_replay,optional,train,kaggle_02,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/2,,28
+kaggle_replay_0671,kaggle_replay,optional,train,kaggle_02,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/2,,25
+kaggle_replay_0672,kaggle_replay,optional,train,kaggle_03,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/3,,20
+kaggle_replay_0673,kaggle_replay,optional,train,kaggle_03,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/3,,19
+kaggle_replay_0674,kaggle_replay,optional,train,kaggle_04,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/4,,16
+kaggle_replay_0675,kaggle_replay,optional,train,kaggle_04,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/4,,15
+kaggle_replay_0676,kaggle_replay,optional,train,kaggle_05,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/5,,21
+kaggle_replay_0677,kaggle_replay,optional,train,kaggle_05,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/5,,17
+kaggle_replay_0678,kaggle_replay,optional,train,kaggle_06,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/6,,14
+kaggle_replay_0679,kaggle_replay,optional,train,kaggle_06,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/6,,12
+kaggle_replay_0680,kaggle_replay,optional,train,kaggle_07,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/7,,21
+kaggle_replay_0681,kaggle_replay,optional,train,kaggle_07,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/7,,21
+kaggle_replay_0682,kaggle_replay,optional,train,kaggle_08,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/8,,21
+kaggle_replay_0683,kaggle_replay,optional,train,kaggle_08,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/8,,20
+kaggle_replay_0684,kaggle_replay,optional,train,kaggle_09,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/9,,23
+kaggle_replay_0685,kaggle_replay,optional,train,kaggle_09,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/9,,20
+kaggle_replay_0686,kaggle_replay,optional,train,kaggle_10,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/10,,30
+kaggle_replay_0687,kaggle_replay,optional,train,kaggle_10,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/10,,31
+kaggle_replay_0688,kaggle_replay,optional,train,kaggle_11,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/11,,24
+kaggle_replay_0689,kaggle_replay,optional,train,kaggle_11,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/11,,22
+kaggle_replay_0690,kaggle_replay,optional,train,kaggle_12,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/12,,39
+kaggle_replay_0691,kaggle_replay,optional,train,kaggle_12,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/12,,40
+kaggle_replay_0692,kaggle_replay,optional,train,kaggle_13,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/13,,28
+kaggle_replay_0693,kaggle_replay,optional,train,kaggle_13,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/13,,25
+kaggle_replay_0694,kaggle_replay,optional,train,kaggle_14,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/14,,28
+kaggle_replay_0695,kaggle_replay,optional,train,kaggle_14,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/14,,23
+kaggle_replay_0696,kaggle_replay,optional,train,kaggle_15,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/15,,33
+kaggle_replay_0697,kaggle_replay,optional,train,kaggle_15,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/15,,29
+kaggle_replay_0698,kaggle_replay,optional,train,kaggle_16,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/16,,13
+kaggle_replay_0699,kaggle_replay,optional,train,kaggle_16,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/16,,13
+kaggle_replay_0700,kaggle_replay,optional,train,kaggle_17,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/17,,14
+kaggle_replay_0701,kaggle_replay,optional,train,kaggle_17,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/17,,17
+kaggle_replay_0702,kaggle_replay,optional,train,kaggle_18,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/18,,32
+kaggle_replay_0703,kaggle_replay,optional,train,kaggle_18,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/18,,29
+kaggle_replay_0704,kaggle_replay,optional,train,kaggle_19,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/19,,22
+kaggle_replay_0705,kaggle_replay,optional,train,kaggle_19,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/19,,19
+kaggle_replay_0706,kaggle_replay,optional,train,kaggle_20,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/20,,19
+kaggle_replay_0707,kaggle_replay,optional,train,kaggle_20,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/20,,20
+kaggle_replay_0708,kaggle_replay,optional,train,kaggle_21,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/21,,33
+kaggle_replay_0709,kaggle_replay,optional,train,kaggle_21,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/21,,25
+kaggle_replay_0710,kaggle_replay,optional,train,kaggle_22,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/22,,12
+kaggle_replay_0711,kaggle_replay,optional,train,kaggle_22,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/22,,12
+kaggle_replay_0712,kaggle_replay,optional,train,kaggle_23,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/23,,37
+kaggle_replay_0713,kaggle_replay,optional,train,kaggle_23,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/23,,35
+kaggle_replay_0714,kaggle_replay,optional,train,kaggle_24,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/24,,16
+kaggle_replay_0715,kaggle_replay,optional,train,kaggle_24,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/24,,14
+kaggle_replay_0716,kaggle_replay,optional,train,kaggle_25,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/25,,28
+kaggle_replay_0717,kaggle_replay,optional,train,kaggle_25,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/25,,25
+kaggle_replay_0718,kaggle_replay,optional,train,kaggle_26,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/26,,18
+kaggle_replay_0719,kaggle_replay,optional,train,kaggle_26,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/26,,13
+kaggle_replay_0720,kaggle_replay,optional,train,kaggle_27,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/27,,19
+kaggle_replay_0721,kaggle_replay,optional,train,kaggle_27,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/27,,17
+kaggle_replay_0722,kaggle_replay,optional,train,kaggle_28,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/28,,34
+kaggle_replay_0723,kaggle_replay,optional,train,kaggle_28,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/28,,32
+kaggle_replay_0724,kaggle_replay,optional,train,kaggle_29,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/29,,18
+kaggle_replay_0725,kaggle_replay,optional,train,kaggle_29,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/29,,14
+kaggle_replay_0726,kaggle_replay,optional,train,kaggle_30,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/30,,22
+kaggle_replay_0727,kaggle_replay,optional,train,kaggle_30,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/30,,20
+kaggle_replay_0728,kaggle_replay,optional,train,kaggle_31,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/31,,22
+kaggle_replay_0729,kaggle_replay,optional,train,kaggle_31,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/31,,18
+kaggle_replay_0730,kaggle_replay,optional,train,kaggle_32,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/32,,16
+kaggle_replay_0731,kaggle_replay,optional,train,kaggle_32,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/32,,16
+kaggle_replay_0732,kaggle_replay,optional,train,kaggle_33,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/33,,15
+kaggle_replay_0733,kaggle_replay,optional,train,kaggle_33,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/33,,16
+kaggle_replay_0734,kaggle_replay,optional,train,kaggle_34,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/34,,22
+kaggle_replay_0735,kaggle_replay,optional,train,kaggle_34,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/34,,24
+kaggle_replay_0736,kaggle_replay,optional,train,kaggle_35,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/35,,37
+kaggle_replay_0737,kaggle_replay,optional,train,kaggle_35,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/35,,34
+kaggle_replay_0738,kaggle_replay,optional,train,kaggle_36,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/36,,25
+kaggle_replay_0739,kaggle_replay,optional,train,kaggle_36,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/36,,19
+kaggle_replay_0740,kaggle_replay,optional,train,kaggle_37,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/37,,30
+kaggle_replay_0741,kaggle_replay,optional,train,kaggle_37,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/37,,24
+kaggle_replay_0742,kaggle_replay,optional,train,kaggle_38,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/38,,20
+kaggle_replay_0743,kaggle_replay,optional,train,kaggle_38,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/38,,17
+kaggle_replay_0744,kaggle_replay,optional,train,kaggle_39,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/39,,19
+kaggle_replay_0745,kaggle_replay,optional,train,kaggle_39,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/39,,18
+kaggle_replay_0746,kaggle_replay,optional,train,kaggle_40,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/40,,16
+kaggle_replay_0747,kaggle_replay,optional,train,kaggle_40,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/40,,15
+kaggle_replay_0748,kaggle_replay,optional,train,kaggle_41,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/41,,22
+kaggle_replay_0749,kaggle_replay,optional,train,kaggle_41,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/41,,17
+kaggle_replay_0750,kaggle_replay,optional,train,kaggle_42,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/42,,22
+kaggle_replay_0751,kaggle_replay,optional,train,kaggle_42,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/42,,22
+kaggle_replay_0752,kaggle_replay,optional,train,kaggle_43,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/43,,31
+kaggle_replay_0753,kaggle_replay,optional,train,kaggle_43,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/43,,28
+kaggle_replay_0754,kaggle_replay,optional,train,kaggle_44,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/44,,28
+kaggle_replay_0755,kaggle_replay,optional,train,kaggle_44,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/44,,22
+kaggle_replay_0756,kaggle_replay,optional,train,kaggle_45,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/45,,21
+kaggle_replay_0757,kaggle_replay,optional,train,kaggle_45,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/45,,13
+kaggle_replay_0758,kaggle_replay,optional,train,kaggle_46,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/46,,34
+kaggle_replay_0759,kaggle_replay,optional,train,kaggle_46,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/46,,28
+kaggle_replay_0760,kaggle_replay,optional,train,kaggle_47,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/47,,36
+kaggle_replay_0761,kaggle_replay,optional,train,kaggle_47,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/47,,30
+kaggle_replay_0762,kaggle_replay,optional,train,kaggle_48,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/48,,22
+kaggle_replay_0763,kaggle_replay,optional,train,kaggle_48,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/48,,19
+kaggle_replay_0764,kaggle_replay,optional,train,kaggle_49,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/49,,55
+kaggle_replay_0765,kaggle_replay,optional,train,kaggle_49,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/49,,48
+kaggle_replay_0766,kaggle_replay,optional,train,kaggle_50,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/50,,24
+kaggle_replay_0767,kaggle_replay,optional,train,kaggle_50,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/50,,19
+kaggle_replay_0768,kaggle_replay,optional,train,kaggle_51,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/51,,24
+kaggle_replay_0769,kaggle_replay,optional,train,kaggle_51,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/51,,18
+kaggle_replay_0770,kaggle_replay,optional,train,kaggle_52,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/52,,40
+kaggle_replay_0771,kaggle_replay,optional,train,kaggle_52,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/52,,39
+kaggle_replay_0772,kaggle_replay,optional,train,kaggle_53,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/53,,21
+kaggle_replay_0773,kaggle_replay,optional,train,kaggle_53,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/53,,20
+kaggle_replay_0774,kaggle_replay,optional,train,kaggle_54,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/attack/54,,18
+kaggle_replay_0775,kaggle_replay,optional,train,kaggle_54,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/train/real/54,,15
+kaggle_replay_0776,kaggle_replay,optional,test,kaggle_55,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/55,,32
+kaggle_replay_0777,kaggle_replay,optional,test,kaggle_55,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/55,,27
+kaggle_replay_0778,kaggle_replay,optional,test,kaggle_56,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/56,,7
+kaggle_replay_0779,kaggle_replay,optional,test,kaggle_56,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/56,,13
+kaggle_replay_0780,kaggle_replay,optional,test,kaggle_57,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/57,,27
+kaggle_replay_0781,kaggle_replay,optional,test,kaggle_57,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/57,,25
+kaggle_replay_0782,kaggle_replay,optional,test,kaggle_58,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/58,,29
+kaggle_replay_0783,kaggle_replay,optional,test,kaggle_58,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/58,,43
+kaggle_replay_0784,kaggle_replay,optional,test,kaggle_59,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/59,,33
+kaggle_replay_0785,kaggle_replay,optional,test,kaggle_59,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/59,,33
+kaggle_replay_0786,kaggle_replay,optional,test,kaggle_60,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/60,,24
+kaggle_replay_0787,kaggle_replay,optional,test,kaggle_60,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/60,,21
+kaggle_replay_0788,kaggle_replay,optional,test,kaggle_61,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/61,,39
+kaggle_replay_0789,kaggle_replay,optional,test,kaggle_61,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/61,,39
+kaggle_replay_0790,kaggle_replay,optional,test,kaggle_62,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/62,,23
+kaggle_replay_0791,kaggle_replay,optional,test,kaggle_62,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/62,,27
+kaggle_replay_0792,kaggle_replay,optional,test,kaggle_63,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/63,,16
+kaggle_replay_0793,kaggle_replay,optional,test,kaggle_63,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/63,,17
+kaggle_replay_0794,kaggle_replay,optional,test,kaggle_64,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/64,,28
+kaggle_replay_0795,kaggle_replay,optional,test,kaggle_64,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/64,,22
+kaggle_replay_0796,kaggle_replay,optional,test,kaggle_65,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/65,,30
+kaggle_replay_0797,kaggle_replay,optional,test,kaggle_65,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/65,,31
+kaggle_replay_0798,kaggle_replay,optional,test,kaggle_66,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/66,,9
+kaggle_replay_0799,kaggle_replay,optional,test,kaggle_66,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/66,,11
+kaggle_replay_0800,kaggle_replay,optional,test,kaggle_67,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/67,,15
+kaggle_replay_0801,kaggle_replay,optional,test,kaggle_67,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/67,,18
+kaggle_replay_0802,kaggle_replay,optional,test,kaggle_68,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/68,,30
+kaggle_replay_0803,kaggle_replay,optional,test,kaggle_68,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/68,,23
+kaggle_replay_0804,kaggle_replay,optional,test,kaggle_69,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/69,,24
+kaggle_replay_0805,kaggle_replay,optional,test,kaggle_69,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/69,,22
+kaggle_replay_0806,kaggle_replay,optional,test,kaggle_70,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/70,,34
+kaggle_replay_0807,kaggle_replay,optional,test,kaggle_70,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/70,,29
+kaggle_replay_0808,kaggle_replay,optional,test,kaggle_71,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/71,,28
+kaggle_replay_0809,kaggle_replay,optional,test,kaggle_71,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/71,,20
+kaggle_replay_0810,kaggle_replay,optional,test,kaggle_72,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/72,,34
+kaggle_replay_0811,kaggle_replay,optional,test,kaggle_72,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/72,,31
+kaggle_replay_0812,kaggle_replay,optional,test,kaggle_73,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/73,,21
+kaggle_replay_0813,kaggle_replay,optional,test,kaggle_73,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/73,,23
+kaggle_replay_0814,kaggle_replay,optional,test,kaggle_74,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/74,,35
+kaggle_replay_0815,kaggle_replay,optional,test,kaggle_74,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/74,,26
+kaggle_replay_0816,kaggle_replay,optional,test,kaggle_75,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/75,,42
+kaggle_replay_0817,kaggle_replay,optional,test,kaggle_75,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/75,,45
+kaggle_replay_0818,kaggle_replay,optional,test,kaggle_76,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/76,,23
+kaggle_replay_0819,kaggle_replay,optional,test,kaggle_76,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/76,,18
+kaggle_replay_0820,kaggle_replay,optional,test,kaggle_77,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/77,,28
+kaggle_replay_0821,kaggle_replay,optional,test,kaggle_77,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/77,,23
+kaggle_replay_0822,kaggle_replay,optional,test,kaggle_78,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/78,,24
+kaggle_replay_0823,kaggle_replay,optional,test,kaggle_78,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/78,,24
+kaggle_replay_0824,kaggle_replay,optional,test,kaggle_79,,0,replay,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/attack/79,,30
+kaggle_replay_0825,kaggle_replay,optional,test,kaggle_79,,1,none,425 dataset/Anti Spoofing Replay attack Dataset/FULL_DATASET_KAGGLE/FULL_DATASET_FRAMES/test/real/79,,26
+replay_30_0826,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--6287e2f608ea00759b5c156e/replay_video.mp4,,420
+replay_30_0827,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--62880080572a894c5df8f427/replay_video.mp4,,377
+replay_30_0828,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--62887f049bdab7061555fd99/replay_video.mp4,,459
+replay_30_0829,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--6288bb0ae5f8af70ce83a28a/replay_video.mp4,,539
+replay_30_0830,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--6288edb3dfbf29134f7c3012/replay_video.mp4,,403
+replay_30_0831,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--6289196875a5cf63cd0cb302/replay_video.mp4,,371
+replay_30_0832,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--6289d29083bc27584c65e943/replay_video.mp4,,326
+replay_30_0833,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628a50ad08ea00759b6e5f8b/replay_video.mp4,,408
+replay_30_0834,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628a68b5180bc205cf8704d2/replay_video.mp4,,320
+replay_30_0835,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628befdf75a5cf63cd2c633b/replay_video.mp4,,201
+replay_30_0836,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628c4ed4572a894c5d1f9737/replay_video.mp4,,386
+replay_30_0837,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628c9dbb2579312f1ac7ee6f/replay_video.mp4,,307
+replay_30_0838,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628cc2211b4d6738e8ba8f01/replay_video.mp4,,524
+replay_30_0839,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628ce0878d34a916af69632c/replay_video.mp4,,509
+replay_30_0840,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--628cf4bd1b4d6738e8be182d/replay_video.mp4,,393
+replay_30_0841,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--62e07940dc9a541ecee54262/replay_video.mp4,,339
+replay_30_0842,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001ffba3c--62ec773002bd766f640a8f89/replay_video.mp4,,263
+replay_30_0843,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--629e521084888b2b81b3ac64/replay_video.mp4,,526
+replay_30_0844,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--62aef2b0913966743ab8c9d5/replay_video.mp4,,278
+replay_30_0845,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--6308fa26a22771012d91606c/replay_video.mp4,,232
+replay_30_0846,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--630b66fab961b45a3ceb1ca9/replay_video.mp4,,332
+replay_30_0847,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--630b6ba7e3a4854c648025ea/replay_video.mp4,,357
+replay_30_0848,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--630e1f3ae371414f32846a04/replay_video.mp4,,787
+replay_30_0849,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--6321679c014598092a3db5fd/replay_video.mp4,,498
+replay_30_0850,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--632191ab697aa430ec399453/replay_video.mp4,,484
+replay_30_0851,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--63298657068b1b4bbfcf7e1a/replay_video.mp4,,284
+replay_30_0852,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--63329806626295715caa9f89/replay_video.mp4,,300
+replay_30_0853,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--633bddecfc74d91be0d4f30f/replay_video.MOV,,473
+replay_30_0854,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--633c46dd38f9495ed344be8d/replay_video.mp4,,379
+replay_30_0855,replay_30,optional,,,,0,replay,425 dataset/Antispoofing Replay Dataset/samples/0001fffbd2--63792b6b19c2d72a00bf9afa/replay_video.mp4,,557
+replay_display_0856,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024625.mp4,,349
+replay_display_0857,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024646.mp4,,344
+replay_display_0858,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024707.mp4,,341
+replay_display_0859,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024729.mp4,,333
+replay_display_0860,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024756.mp4,,369
+replay_display_0861,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024818.mp4,,352
+replay_display_0862,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024856.mp4,,345
+replay_display_0863,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024915.mp4,,348
+replay_display_0864,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Honor70/20241126_024942.mp4,,327
+replay_display_0865,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Pixel7/20241126_030523.mp4,,306
+replay_display_0866,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Pixel7/20241126_030713.mp4,,352
+replay_display_0867,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Pixel7/20241126_030745.mp4,,319
+replay_display_0868,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Galaxy_a54-Pixel7/20241126_030805.mp4,,316
+replay_display_0869,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025628.mp4,,359
+replay_display_0870,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025649.mp4,,350
+replay_display_0871,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025707.mp4,,344
+replay_display_0872,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025726.mp4,,331
+replay_display_0873,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025811.mp4,,328
+replay_display_0874,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025904.mp4,,321
+replay_display_0875,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025922.mp4,,324
+replay_display_0876,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_025940.mp4,,326
+replay_display_0877,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Honor70-pixel7/VID_20241126_030002.mp4,,302
+replay_display_0878,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183349660.mp4,,298
+replay_display_0879,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183519743.mp4,,343
+replay_display_0880,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183559095.mp4,,289
+replay_display_0881,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183641131.mp4,,368
+replay_display_0882,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183710252.mp4,,342
+replay_display_0883,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183756742.mp4,,306
+replay_display_0884,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183840182.mp4,,359
+replay_display_0885,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183909317.mp4,,363
+replay_display_0886,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_mobile/Pixel7-Honor70/PXL_20230324_183948636.mp4,,320
+replay_display_0887,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_PC/20240823_194131.mp4,,432
+replay_display_0888,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_PC/20240823_194241.mp4,,451
+replay_display_0889,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_PC/IMG_5915.MOV,,466
+replay_display_0890,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_PC/IMG_5987.MOV,,472
+replay_display_0891,replay_display,optional,,,,0,replay,425 dataset/Replay Attack Dataset - Display & Mobile Spoofing/Replay dataset sample/Replay_PC/VID_20240823_171603.mp4,,467

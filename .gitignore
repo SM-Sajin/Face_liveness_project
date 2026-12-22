@@ -1,0 +1,12 @@
+# datasets (large, contain faces, licences may forbid redistribution)
+425 dataset/
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# model weights
+*.pt
+*.pth
