@@ -40,10 +40,12 @@ def largest_face(image):
     face = max(faces, key=lambda f: f[2] * f[3])
     return (*(face[:4] / scale), float(face[-1]))
 
+#up to n evenly spaced items from a list
 
 def evenly(items, n):
     return [items[i] for i in np.unique(np.linspace(0, len(items) - 1, min(n, len(items))).round().astype(int))]
 
+#evenly spaced frames sorted by frame num
 
 def casia_frames(row):
     folder = ROOT / row["path"]
@@ -101,6 +103,7 @@ def video_frames(path):
                 yield index, frame
     cap.release()
 
+#measure average face framing
 
 with MANIFEST.open(newline="", encoding="utf-8") as f:
     manifest = list(csv.DictReader(f))
@@ -143,3 +146,5 @@ print("mask crops:", sum(c[3] != "" for c in crops), "| frames without a face:",
 print("frames without a face, by video:", missed)
 print("videos with no crop at all:",
       [r["presentation_id"] for r in casia + masks if r["presentation_id"] not in covered])
+
+## Saved metadata for all crops and print summary stats
