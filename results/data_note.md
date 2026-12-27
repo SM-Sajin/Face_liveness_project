@@ -126,7 +126,13 @@ Limits to state in the report:
 **Repeated photos.** Some CelebA-Spoof photos are filed under several person IDs, mostly screen
 photos of a few faces under IDs 6302-6358 and 7139-7149. A search over all pairs of sampled crops found
 879 such pairs across 95 IDs (`repeated_photos.csv`). Linked IDs are treated as one person, and 68 training
-images of 7 people whose photos are also in test were dropped. No detected repeat crosses a split.
+images of 7 people whose photos are also in test were dropped.
+
+**Correction after training.** That search missed some repeats. A second one, which aligns the two faces before
+comparing them, found the same photo across splits for 23 validation images (4 people) and 9 test images
+(6 people); see `cross_split_repeats.csv`. Without those validation people the deep CNN's validation ACER is
+1.95% instead of 1.94%, and the best threshold is still 0.744. `evaluate.py` leaves the
+6 test people (142 images) out of the test result; this was decided before scoring.
 The search finds the same photo, not different photos of one person under two IDs.
 
 ## Training batches (Step 4)

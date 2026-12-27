@@ -1,0 +1,121 @@
+{
+  "split": "test",
+  "model": "deep",
+  "epoch": 40,
+  "tau": 0.744,
+  "BPCER": 0.011113532359991284,
+  "APCER": 0.16037645251128396,
+  "ACER": 0.08574499243563763,
+  "APCER3D": 0.020202020202020204,
+  "n_live": 9178,
+  "n_attack": 10413,
+  "APCER_print": 0.12594570538495772,
+  "n_print": 2247,
+  "APCER_replay": 0.25707842645953394,
+  "n_replay": 3991,
+  "APCER_paper_mask": 0.10706436420722135,
+  "n_paper_mask": 3185,
+  "n_mask3d": 990,
+  "interval_95": {
+    "BPCER": [
+      0.00898134667272193,
+      0.01354327240695882
+    ],
+    "APCER": [
+      0.1425528163904701,
+      0.17717505155578503
+    ],
+    "APCER_paper_mask": [
+      0.08415271651019869,
+      0.13152617871871586
+    ],
+    "APCER_print": [
+      0.09385805609024271,
+      0.16032717071879676
+    ],
+    "APCER_replay": [
+      0.22425126779323282,
+      0.288248137781929
+    ],
+    "ACER": [
+      0.0768391471119238,
+      0.09400890289697364
+    ],
+    "APCER3D": [
+      0.009615384615384616,
+      0.03333333333333333
+    ]
+  },
+  "by_dataset": {
+    "casia": {
+      "n_live": 90,
+      "n_attack": 270,
+      "BPCER": 0.011111111111111112,
+      "APCER": 0.014814814814814815,
+      "ACER": 0.012962962962962964,
+      "APCER_print": 0.022222222222222223,
+      "n_print": 180,
+      "APCER_replay": 0.0,
+      "n_replay": 90
+    },
+    "celeba_spoof": {
+      "n_live": 9088,
+      "n_attack": 10143,
+      "BPCER": 0.01111355633802817,
+      "APCER": 0.1642512077294686,
+      "ACER": 0.08768238203374838,
+      "APCER_print": 0.13497822931785197,
+      "n_print": 2067,
+      "APCER_replay": 0.26300948474750063,
+      "n_replay": 3901,
+      "APCER_paper_mask": 0.10706436420722135,
+      "n_paper_mask": 3185,
+      "APCER_mask3d": 0.020202020202020204,
+      "n_mask3d": 990
+    }
+  },
+  "with_removed_people": {
+    "n_live": 9238,
+    "n_attack": 10495,
+    "BPCER": 0.011041350941762286,
+    "APCER": 0.15931395902810863,
+    "ACER": 0.08517765498493546,
+    "APCER_print": 0.12483458314953683,
+    "n_print": 2267,
+    "APCER_replay": 0.25452741255271644,
+    "n_replay": 4031,
+    "APCER_paper_mask": 0.10728808257741633,
+    "n_paper_mask": 3197,
+    "APCER_mask3d": 0.02,
+    "n_mask3d": 1000
+  },
+  "removed_people": [
+    "celeba_05033",
+    "celeba_05169",
+    "celeba_07045",
+    "celeba_08673",
+    "celeba_08828",
+    "celeba_10097"
+  ],
+  "removed_presentations": 142,
+  "mask_videos_from_other_sources": {
+    "paper": {
+      "videos": 10,
+      "accepted": 1,
+      "APCER": 0.1,
+      "mean_score": 0.17814469666413374
+    },
+    "silicone": {
+      "videos": 33,
+      "accepted": 8,
+      "APCER": 0.24242424242424243,
+      "mean_score": 0.42559744138839345
+    },
+    "textile": {
+      "videos": 23,
+      "accepted": 3,
+      "APCER": 0.13043478260869565,
+      "mean_score": 0.29384804864028685
+    }
+  }
+}

@@ -1,0 +1,11 @@
+kind,validation_images,validation_accepted,validation_APCER,test_images,test_accepted,test_APCER
+PC screen,745,8,0.010738,1928,919,0.47666
+A4 print,456,8,0.017544,699,168,0.240343
+Upper-body paper mask,468,13,0.027778,1206,271,0.22471
+Poster,486,12,0.024691,478,88,0.1841
+Phone screen,482,21,0.043568,1000,70,0.07
+Face paper mask,486,5,0.010288,993,55,0.055388
+Tablet screen,486,23,0.047325,973,37,0.038027
+Photo print,492,11,0.022358,890,23,0.025843
+3D mask,480,4,0.008333,990,20,0.020202
+Region paper mask,486,1,0.002058,986,15,0.015213
