@@ -1,0 +1,28 @@
+{
+  "model": "deep",
+  "status": "finished",
+  "epochs_run": 40,
+  "best_epoch": 40,
+  "best_validation": {
+    "epoch": 40,
+    "tau": 0.744,
+    "n_live": 3159,
+    "n_attack": 5103,
+    "BPCER": 0.018043684710351376,
+    "APCER": 0.02077209484616892,
+    "ACER": 0.01940788977826015,
+    "APCER_print": 0.021262002743484224,
+    "n_print": 1458,
+    "APCER_replay": 0.030144927536231884,
+    "n_replay": 1725,
+    "APCER_paper_mask": 0.013194444444444444,
+    "n_paper_mask": 1440,
+    "APCER_mask3d": 0.008333333333333333,
+    "n_mask3d": 480,
+    "ACER_casia": 0.0,
+    "ACER_celeba_spoof": 0.01951608221048625
+  },
+  "training_minutes": 97.98435406287511,
+  "stopped_because": "reached the epoch limit",
+  "finished": "2026-12-27T19:57:21"
+}

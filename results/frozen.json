@@ -1,0 +1,10 @@
+{
+  "model": "deep",
+  "parameters": 583009,
+  "epoch": 40,
+  "tau": 0.744,
+  "validation_ACER": 0.01940788977826015,
+  "weights": "models/deep_best.pt",
+  "weights_sha256": "547796d8f314a0508b6607dd05cfbf3a870df411174f05395dd1113d0514425b",
+  "rule": "lowest validation ACER over both networks, all epochs and all thresholds"
+}

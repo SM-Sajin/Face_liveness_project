@@ -20,7 +20,7 @@ def load_split(split):
 
 def to_tensor(batch, device):
     """uint8 N x H x W x 3 to float N x 3 x H x W with values in [0, 1]."""
-    return torch.from_numpy(batch).to(device).permute(0, 3, 1, 2).float().div_(255)
+    return torch.from_numpy(np.array(batch)).to(device).permute(0, 3, 1, 2).float().div_(255)
 
 
 class BalancedBatches:
