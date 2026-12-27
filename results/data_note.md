@@ -4,7 +4,7 @@
 Rebuild it with `.venv/Scripts/python src/build_manifest.py`.
 `label` is 1 for live and 0 for attack.
 
-## Main data: CASIA-FASD (`casia-fasdzip`)
+## CASIA-FASD (`casia-fasdzip`)
 
 | Official split | People | Live | Print | Replay |
 |---|---|---|---|---|
@@ -31,8 +31,8 @@ Judged by eye from one middle frame per video, so please check:
 - Both textile masks appear to be worn by the same person.
 - The paper cut-outs are not counted in APCER3D. They would be reported in their own row.
 
-This leaves three independent 3D-mask groups (silicone, textile_id1, textile_id2).
-A suggestion for Step 3: train on textile_id1, validate on textile_id2, test on silicone.
+These are only three independent 3D-mask groups. Since CelebA-Spoof was added (last section), they are
+better kept out of training and used as a cross-corpus test.
 
 ## Optional data
 
@@ -68,3 +68,74 @@ Median Laplacian variance (higher means sharper), from a sample of up to 300 cro
 A model could learn "very sharp means attack" and look better on masks than it is. In Step 4,
 apply random blur and down-scaling to training images of every class. This may not remove the
 effect, so the report must state it under limitations.
+
+## CelebA-Spoof (Steps 1 and 2)
+
+`celeba_spoof.csv` has one row per image, and each image is one presentation. Rebuild it with
+`.venv/Scripts/python src/add_celeba_spoof.py` (about 3 minutes). It reads the zip parts directly.
+The crop of each row is `data/crops/celeba_spoof/<presentation_id>.png`.
+
+The corpus has 561,575 images. We keep a fixed random sample (seed 425), because many images of one
+person are near-duplicates: per person, at most 4 live images and 6 of each spoof type in train,
+and 10 of each in test.
+
+| Official split | Live | Print | Replay | Paper mask | 3D mask |
+|---|---|---|---|---|---|
+| train | 31,897 | 14,264 | 17,490 | 14,484 | 4,860 (810 people) |
+| test | 9,148 | 2,087 | 3,941 | 3,197 | 1,000 (100 people) |
+
+- Print is photo, poster and A4. Replay is PC, pad and phone. Paper mask is the corpus's face,
+  upper-body and region masks. 3D mask is its "3D Mask" label.
+- 2,022 training images in `live/` folders are labelled as PC attacks. A sample shows screen patterns,
+  so the label file is used and the folder name is ignored.
+- Three people (5028, 7332, 9735) are in both official splits. They were removed from train.
+- Faces are cropped with the boxes supplied by the corpus, adjusted to the CASIA framing.
+
+Limits to state in the report:
+
+- The 3D masks are thin printed films worn on the face, not rigid or silicone masks.
+- A "person" is the face shown. The people wearing the masks are not labelled, and the same wearers
+  may appear in both train and test.
+- Live images are web photographs, while attacks were re-photographed. A model may partly learn this
+  difference. Median sharpness in the training sample is 559 for live and 775 for 3D masks, a smaller gap than with
+  CASIA and the mask videos.
+- Terms: non-commercial research only, and no redistribution of the images.
+
+## Splits (Step 3)
+
+`splits.csv` assigns every presentation to one split. Rebuild with `src/find_repeats.py`
+(about 4 minutes the first time), then `src/make_splits.py`. Counts are presentations
+(one CelebA-Spoof image, or one video).
+
+| Split | Corpus | Live | Print | Replay | Paper mask | 3D mask | People |
+|---|---|---|---|---|---|---|---|
+| train | CelebA-Spoof | 28,724 | 12,824 | 15,771 | 13,026 | 4,368 | 7,317 |
+| train | CASIA | 48 | 96 | 48 | 0 | 0 | 16 |
+| val | CelebA-Spoof | 3,147 | 1,434 | 1,713 | 1,440 | 480 | 812 |
+| val | CASIA | 12 | 24 | 12 | 0 | 0 | 4 |
+| test | CelebA-Spoof | 9,148 | 2,087 | 3,941 | 3,197 | 1,000 | 1,004 |
+| test | CASIA | 90 | 180 | 90 | 0 | 0 | 30 |
+| cross_test | mask videos | 0 | 0 | 0 | 10 | 56 | - |
+
+- 3D-mask people: 727 in train, 80 in val, 100 in test.
+- The official test people of both corpora are unchanged. Validation takes about 10% of the CelebA-Spoof
+  training people, spread over the attack types, and CASIA training people 3, 6, 12 and 14 (seed 425).
+- cross_test has 33 silicone, 23 textile and 10 paper mask videos. It has no live faces, so only APCER can
+  be reported on it, beside the main test result.
+
+**Repeated photos.** Some CelebA-Spoof photos are filed under several person IDs, mostly screen
+photos of a few faces under IDs 6302-6358 and 7139-7149. A search over all pairs of sampled crops found
+879 such pairs across 95 IDs (`repeated_photos.csv`). Linked IDs are treated as one person, and 68 training
+images of 7 people whose photos are also in test were dropped. No detected repeat crosses a split.
+The search finds the same photo, not different photos of one person under two IDs.
+
+## Training batches (Step 4)
+
+`src/pack_data.py` packs the crops of each split into one array file in `data/packed/` (about 4.4 GB, not
+in Git): 78,553 train, 9,174 validation, 26,573 test and 1,307 cross_test crops.
+
+- A batch has 64 live and 64 attack crops. 13 of each 64 come from CASIA. The attack type is never used to
+  choose or label a training image.
+- An epoch is 563 batches (72,064 crops) and passes once over the CelebA-Spoof live crops. The CASIA live
+  crops are therefore drawn several times per epoch, each time with new random augmentation.
+- `src/check_step4.py` checks the batches and that both networks can memorise 32 crops.

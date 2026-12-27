@@ -1,0 +1,10 @@
+split,dataset,live,print,replay,paper_mask,mask3d,people
+train,casia,48,96,48,0,0,16
+train,celeba_spoof,28724,12824,15771,13026,4368,7317
+val,casia,12,24,12,0,0,4
+val,celeba_spoof,3147,1434,1713,1440,480,812
+test,casia,90,180,90,0,0,30
+test,celeba_spoof,9148,2087,3941,3197,1000,1004
+cross_test,paper,0,0,0,10,0,10
+cross_test,silicone,0,0,0,0,33,1
+cross_test,textile,0,0,0,0,23,1
